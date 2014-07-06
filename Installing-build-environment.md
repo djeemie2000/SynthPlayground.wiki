@@ -1,4 +1,4 @@
-On old laptop:
+### On old laptop:
 
 * Install linux mint 17 xfce
  * -> gcc at version 4.8.2
