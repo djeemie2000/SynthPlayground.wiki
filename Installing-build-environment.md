@@ -3,7 +3,9 @@
 * Install linux mint 17 xfce
  * -> gcc at version 4.8.2
 * download and install qt5 + tools from http://qt-project.org/downloads
-* `sudo apt-get install git git-gui`
+* `sudo apt-get install git git-gui gitk`
+* configure git user name and email 
+ * https://help.github.com/articles/setting-your-username-in-git 
 * `sudo apt-get install g++`
  * -> g++ at version 4.8.2
 * `sudo apt-get install libgl-dev`
