@@ -12,3 +12,8 @@
 * `sudo apt-get install libasound-dev`
 * `sudo apt-get install libjack-jackd2-dev`
  * note: libjack-dev has some dependency issue, so used the above
+
+### Additional tools
+* patchage
+* alsa to jack midi converter: a2jmidid
+ * sudo apt-get install a2jmidid
