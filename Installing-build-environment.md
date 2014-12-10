@@ -12,3 +12,5 @@
 * `sudo apt-get install libasound-dev`
 * `sudo apt-get install libjack-jackd2-dev`
  * note: libjack-dev has some dependency issue, so used the above
+
+Note: need to install qjackctl (using apt-get). This will install jackd2. Set realtime mode on when requested upon install
