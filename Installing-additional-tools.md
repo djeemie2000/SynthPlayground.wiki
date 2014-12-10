@@ -1,6 +1,6 @@
 ### Installing additional tools
 
 * Patchage
- * TODO 
+ * sudo apt-get install patchage
 * alsa to jack midi converter: a2jmidid
  * `sudo apt-get install a2jmidid`
