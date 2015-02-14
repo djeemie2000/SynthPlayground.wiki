@@ -9,6 +9,7 @@
 * `sudo apt-get install g++`
  * -> g++ at version 4.8.2
 * `sudo apt-get install libgl-dev`
+ * or else: sudo apt-get install libgl1-mesa-dev
 * `sudo apt-get install libasound-dev`
 * `sudo apt-get install libjack-jackd2-dev`
  * note: libjack-dev has some dependency issue, so used the above
