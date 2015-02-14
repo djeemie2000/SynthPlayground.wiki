@@ -9,9 +9,13 @@
 * `sudo apt-get install g++`
  * -> g++ at version 4.8.2
 * `sudo apt-get install libgl-dev`
- * or else: sudo apt-get install libgl1-mesa-dev
 * `sudo apt-get install libasound-dev`
 * `sudo apt-get install libjack-jackd2-dev`
  * note: libjack-dev has some dependency issue, so used the above
 
 Note: need to install qjackctl (using apt-get). This will install jackd2. Set realtime mode on when requested upon install
+
+### On dev laptop:
+
+* idem
+* sudo apt-get install libgl1-mesa-dev for installing libgl-dev (?)
